@@ -1,0 +1,1 @@
+“Marketing emails are HTML-heavy. After converting HTML to text, some formatting artifacts remain, which is expected. Basic text normalization was applied to improve readability.”
